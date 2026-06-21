@@ -1,0 +1,49 @@
+{
+  "schema_version": 8,
+  "labels": {
+    "Person": {
+      "id": 2,
+      "created_at": "2026-06-20T12:25:29.628980076Z",
+      "state": "Active"
+    },
+    "Platform": {
+      "id": 4,
+      "created_at": "2026-06-20T12:25:29.631325352Z",
+      "state": "Active"
+    },
+    "Product": {
+      "id": 3,
+      "created_at": "2026-06-20T12:25:29.630193883Z",
+      "state": "Active"
+    },
+    "TechCompany": {
+      "id": 5,
+      "created_at": "2026-06-20T12:25:29.631891472Z",
+      "state": "Active"
+    },
+    "Company": {
+      "id": 1,
+      "created_at": "2026-06-20T12:25:29.627962342Z",
+      "state": "Active"
+    },
+    "LogisticsCompany": {
+      "id": 6,
+      "created_at": "2026-06-20T12:25:29.632189709Z",
+      "state": "Active"
+    },
+    "FinancialCompany": {
+      "id": 7,
+      "created_at": "2026-06-20T12:25:29.632514660Z",
+      "state": "Active"
+    }
+  },
+  "edge_types": {},
+  "properties": {},
+  "indexes": [],
+  "constraints": [],
+  "schemaless_registry": {
+    "name_to_id": {},
+    "id_to_name": {},
+    "next_local_id": 1
+  }
+}
